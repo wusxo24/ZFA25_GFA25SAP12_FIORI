@@ -1,0 +1,28 @@
+# Node modules
+node_modules/
+
+# UI5 build output
+dist/
+target/
+
+# Local server configurations
+.ui5/
+.tmp/
+
+# IDE specific files
+.project
+.settings/
+.classpath
+.vscode/
+
+# Package manager lock files
+package-lock.json
+yarn.lock
+
+# Log files
+*.log
+
+# Other temporary or generated files
+*.tmp
+*.bak
+*.swp
